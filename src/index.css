@@ -119,7 +119,7 @@ body {
   --card-h: calc((100dvh - 240px - (var(--rows) - 1) * var(--gap)) / var(--rows));
 
   display: grid;
-  grid-template-columns: repeat(var(--columns), 1fr);
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
   gap: var(--gap);
   width: min(100%, calc(var(--card-h) * 3 / 4 * var(--columns) + (var(--columns) - 1) * var(--gap)));
   margin: 0 auto;
